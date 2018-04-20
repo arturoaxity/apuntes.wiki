@@ -4,3 +4,6 @@ https://www.desarrolloweb.com/manuales/manual-angular-2.html
 https://openlibra.com/es/book/download/typescript
 https://www.typescriptlang.org/docs/handbook/jsx.html
 http://reactivex.io/rxjs/class/es6/MiscJSDoc.js~ObserverDoc.html
+
+servicio de angular : una clase que se inyecta
+provider : es la manera de inyectar dependencias
