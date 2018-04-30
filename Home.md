@@ -53,3 +53,28 @@ ERROR in src/app/formlogin/formlogin.component.spec.ts(56,30): error TS2345: Arg
 	beforeeach antes de todas las proebas promero ejecuto esta y despues todas las demas
         beforeAll antes de todas las pruebas 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+abstract factory
+Builder()
+factorymethot()
+objectPool()
+prototype
+singleton
+
