@@ -77,4 +77,13 @@ factorymethot()
 objectPool()
 prototype
 singleton
+
 structural
+facade
+adapter
+bridye
+compositor 
+decorator
+flyweight
+private class data 
+proxy
