@@ -9,7 +9,7 @@ servicio de angular : una clase que se inyecta
 provider : es la manera de inyectar dependencias
 solid como programar
 
-
+https://regex101.com/
 
 ,
     @NamedQuery(name = "AircraftDO.findByAircraftId" , query = "SELECT a FROM AircraftDO a INNER JOIN a.carrier b WHERE b.idCarrier = :idCarrier"),
