@@ -77,4 +77,4 @@ factorymethot()
 objectPool()
 prototype
 singleton
-
+structural
