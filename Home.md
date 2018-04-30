@@ -87,3 +87,40 @@ decorator
 flyweight
 private class data 
 proxy
+
+
+command
+interpreter
+iterator
+mediator
+memento
+nullobject
+observer
+state
+strategy
+template method
+visitor
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+facade 
+singleton 
+abstracfactory
+proxy
+object pool
+command
+observer
+strategy
+
+
