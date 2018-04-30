@@ -10,7 +10,7 @@ provider : es la manera de inyectar dependencias
 solid como programar
 
 https://regex101.com/
-
+patron cadena de responsabilidades
 ,
     @NamedQuery(name = "AircraftDO.findByAircraftId" , query = "SELECT a FROM AircraftDO a INNER JOIN a.carrier b WHERE b.idCarrier = :idCarrier"),
     @NamedQuery(name="AircraftDO.findByCarrierCode" , query ="SELECT a FROM AircraftDO a INNER JOIN a.carrier b WHERE b.code =  : code")
